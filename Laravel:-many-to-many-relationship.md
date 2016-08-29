@@ -7,16 +7,16 @@ Here is my Solution.
 ## Product vs Category
 Product:
 
-class Product extends Model
+`class Product extends Model
 {
     public function categories() {
         return $this->belongsToMany('App\Category', 'products_categories'); //product_id category_id
     }
-}
+}`
 
 Category: 
 
-class Category extends Model implements ModelInterface, SluggableInterface
+`class Category extends Model implements ModelInterface, SluggableInterface
 {
     use SluggableTrait;
 
@@ -44,9 +44,9 @@ class Category extends Model implements ModelInterface, SluggableInterface
     {
         return 'category/'.$this->attributes['slug'];
     }
-}
+}`
 
-** That is nested category 
+_** That is nested category _
 
 ## ProductController > Edit
 $curCategory = $product->categories;
