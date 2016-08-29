@@ -6,12 +6,19 @@ Here is my Solution.
 
 ## Product vs Category
 Product:
+
 `class Product extends Model`
+
 `{`
+
     `public function categories() {`
+
         `return $this->belongsToMany('App\Category', 'products_categories'); //product_id category_id`
+
     `}`
+
 `}`
+
 
 Category: 
 `class Category extends Node {`
