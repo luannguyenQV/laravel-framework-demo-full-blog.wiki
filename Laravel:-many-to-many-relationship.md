@@ -1,1 +1,1 @@
-## Product to Category
+## Product vs Category
