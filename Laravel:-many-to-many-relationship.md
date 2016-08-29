@@ -45,6 +45,7 @@ class Category extends Model implements ModelInterface, SluggableInterface
         return 'category/'.$this->attributes['slug'];
     }
 }
+
 ** That is nested category 
 
 ## ProductController > Edit
