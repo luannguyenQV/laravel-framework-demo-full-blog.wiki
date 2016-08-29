@@ -6,6 +6,7 @@ Here is my Solution.
 
 ## Product vs Category
 Product:
+
 class Product extends Model
 {
     public function categories() {
@@ -14,6 +15,7 @@ class Product extends Model
 }
 
 Category: 
+
 class Category extends Model implements ModelInterface, SluggableInterface
 {
     use SluggableTrait;
