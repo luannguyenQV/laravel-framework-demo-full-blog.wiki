@@ -1,5 +1,3 @@
-> 
-***
 What is casting?
 Convert attributes to another data type.
 
